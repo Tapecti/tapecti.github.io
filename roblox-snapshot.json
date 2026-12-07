@@ -1,12 +1,12 @@
 {
-  "savedAt": "2026-10-30T19:22:58.255Z",
+  "savedAt": "2026-12-07T16:29:42.986Z",
   "user": {
     "id": 5299412295,
     "name": "Tapecti",
     "displayName": "Tapecti",
     "verified": true,
-    "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-562DEB39DB63558F5ACA5CE6A38347C4-Png/720/720/Avatar/Png/noFilter",
-    "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-562DEB39DB63558F5ACA5CE6A38347C4-Png/420/420/AvatarHeadshot/Png/noFilter"
+    "avatar": "https://tr.rbxcdn.com/30DAY-Avatar-2B871AFD87739E71B9BF72BCC2D768CC-Png/720/720/Avatar/Png/noFilter",
+    "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B871AFD87739E71B9BF72BCC2D768CC-Png/420/420/AvatarHeadshot/Png/noFilter"
   },
   "groups": {
     "33519959": {
@@ -14,7 +14,7 @@
       "name": "CRAZAY APS",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 271,
+      "memberCount": 49250,
       "rank": {
         "name": "Member",
         "value": 1
@@ -26,7 +26,7 @@
       "name": "King Ching",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 758141,
+      "memberCount": 759029,
       "rank": {
         "name": "Small Boss",
         "value": 66
@@ -38,7 +38,7 @@
       "name": "Experiment Groupz",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 594,
+      "memberCount": 595,
       "rank": {
         "name": "Admin",
         "value": 234
@@ -50,7 +50,7 @@
       "name": "CRAZAY FOODS",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 131681,
+      "memberCount": 133572,
       "rank": {
         "name": "Member",
         "value": 1
@@ -62,7 +62,7 @@
       "name": "Cook Food",
       "verified": false,
       "ownerId": 423167524,
-      "memberCount": 18804,
+      "memberCount": 18759,
       "rank": {
         "name": "Top Chefs",
         "value": 249
@@ -74,7 +74,7 @@
       "name": "Seaside Seraph",
       "verified": false,
       "ownerId": 5299412295,
-      "memberCount": 282,
+      "memberCount": 283,
       "rank": {
         "name": "Holder",
         "value": 255
@@ -86,19 +86,31 @@
       "name": "Super Fun Noob Games",
       "verified": true,
       "ownerId": 23899869,
-      "memberCount": 1140957,
+      "memberCount": 1166466,
       "rank": {
         "name": "Admin",
         "value": 254
       },
       "icon": "https://tr.rbxcdn.com/180DAY-78c39ab0f575446b57c9b776c86471b2/420/420/Image/Png/noFilter"
     },
+    "151564450": {
+      "id": 151564450,
+      "name": "Crazay Dropper",
+      "verified": false,
+      "ownerId": 382906892,
+      "memberCount": 2792,
+      "rank": {
+        "name": "Member",
+        "value": 1
+      },
+      "icon": "https://tr.rbxcdn.com/180DAY-d515aaff5c8af60146b9425fa8b11663/420/420/Image/Png/noFilter"
+    },
     "317560948": {
       "id": 317560948,
       "name": "David X Rats",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 437,
+      "memberCount": 435,
       "rank": {
         "name": "Admin",
         "value": 254
@@ -110,7 +122,7 @@
       "name": "Crazay Singh",
       "verified": false,
       "ownerId": 423167524,
-      "memberCount": 15417,
+      "memberCount": 15373,
       "rank": {
         "name": "Admin",
         "value": 200
@@ -122,7 +134,7 @@
       "name": "Crazay Houses",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 95218,
+      "memberCount": 101205,
       "rank": {
         "name": "Member",
         "value": 1
@@ -134,7 +146,7 @@
       "name": "Debt Builders",
       "verified": true,
       "ownerId": 382906892,
-      "memberCount": 984507,
+      "memberCount": 984293,
       "rank": {
         "name": "Member",
         "value": 1
@@ -148,67 +160,67 @@
       "name": "MustacheJoey",
       "displayName": "joey",
       "verified": true,
-      "followers": 10307,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C172BFE000283ABD9AF049431B449077-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 10280,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-89E6741EE6A28D84DBF40E9CCDA659E4-Png/420/420/AvatarHeadshot/Png/noFilter"
     },
     "46415248": {
       "id": 46415248,
       "name": "dead3yex",
       "displayName": "dead3ye",
       "verified": true,
-      "followers": 60602,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-568626036D442946B5CD9B08CCEDEE7F-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 60623,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3A56A0DA36A5A42626EF022BFA2FC756-Png/420/420/AvatarHeadshot/Png/noFilter"
     },
     "91632145": {
       "id": 91632145,
       "name": "pedrogamer789",
       "displayName": "SmokeBomb",
       "verified": false,
-      "followers": 96,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8F4272E5E7904DB89BFBCA7234D425D0-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 93,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D7C331E684BEA2028A922B132D5B3396-Png/420/420/AvatarHeadshot/Png/noFilter"
     },
     "382906892": {
       "id": 382906892,
       "name": "BuzzWantMoney",
       "displayName": "King",
       "verified": true,
-      "followers": 4220,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F8355D723A6B1675C29C1183182D2868-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 4805,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-231F960858F9E4DFC1767D40368723B7-Png/420/420/AvatarHeadshot/Png/noFilter"
     },
     "486226211": {
       "id": 486226211,
       "name": "r_Slender",
       "displayName": "Slender",
       "verified": false,
-      "followers": 5882,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5DB1F92A135644D3ED9AA5D84726CD0D-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 5844,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3E7EDC9D6E22B8E6B6819A23159CCE3D-Png/420/420/AvatarHeadshot/Png/noFilter"
     },
     "1470652660": {
       "id": 1470652660,
       "name": "andinations",
       "displayName": "Gabriel",
       "verified": true,
-      "followers": 59126,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1A64B073BAB146F25427B0521615D14E-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 59101,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-500819F013EF6F3BF234CF084BC8544D-Png/420/420/AvatarHeadshot/Png/noFilter"
     },
     "4728895801": {
       "id": 4728895801,
       "name": "RyanDesignUI",
       "displayName": "Ryan",
       "verified": false,
-      "followers": 1094,
-      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-221D3D35D0C287AFA79EB44FE6296BC5-Png/420/420/AvatarHeadshot/Png/noFilter"
+      "followers": 1111,
+      "headshot": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F766084B9B373CAB891A1FB5F881128C-Png/420/420/AvatarHeadshot/Png/noFilter"
     }
   },
   "experiences": {
     "my-asmr-house": {
       "universeId": "10586746293",
       "description": "My ASMR House 🏠🎧\n\n☀️ Daytime\nYou’re safe… for now.\n🛋️ Drag ASMR furniture back to your house\n🚪 Unlock new rooms\n💰 Earn cash from your ASMR collection\n\n🌙 But at night...\nThe Monsters are outside… \n🔒 Stay inside your ASMR House\n👹 Don’t let the Monsters find you!\n\n👍 LIKE + ⭐ FAVORITE to survive the next update!",
-      "playing": 2930,
-      "visits": 19723942,
-      "favorites": 83860,
+      "playing": 282,
+      "visits": 22723658,
+      "favorites": 94219,
       "created": "2026-07-28T17:41:23.639Z",
-      "updated": "2026-10-24T16:39:35.786Z",
+      "updated": "2026-11-28T13:33:37.175Z",
       "maxPlayers": 7,
       "genre": "Survival",
       "creator": {
@@ -218,20 +230,19 @@
         "verified": false
       },
       "images": [
-        "https://tr.rbxcdn.com/180DAY-90a0571a0605ade0c1761b0d0fa20a87/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-43413d24888f986ecba69bd861d5a410/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-a3bff1a0f5fa23d63dec772ac650e634/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-8c6f70ce238745f869a979575a2b4bbd/768/432/Image/Png/noFilter"
       ],
-      "likes": 43871,
-      "dislikes": 2595
+      "likes": 48012,
+      "dislikes": 2942
     },
     "driving-test": {
       "universeId": "9273584416",
       "description": "🚗 Welcome to Driving Test! Can you pass the ultimate driving exam? 🚗 \n\nDrive through challenging courses, avoid obstacles, and park perfectly to complete each stage. Every level tests your precision, control, and patience. This obby is made to make you a better driver!\n\n⭐ Unlock new cars\n🚘 Complete challenging parking courses\n🏆 Beat every stage\n🔥 Can you pass the final test?\n\n\nTags: Drive Car Challenge OBBY",
-      "playing": 184,
-      "visits": 15965489,
-      "favorites": 659007,
+      "playing": 31,
+      "visits": 16391192,
+      "favorites": 677344,
       "created": "2025-11-30T13:46:11.667Z",
       "updated": "2026-09-12T14:45:16.825Z",
       "maxPlayers": 8,
@@ -246,13 +257,13 @@
         "https://tr.rbxcdn.com/180DAY-56fe2c7c08095c520dcf2704bcb9420a/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-6870126e6abc0b4e3901184ce44f0a86/768/432/Image/Png/noFilter"
       ],
-      "likes": 14822,
-      "dislikes": 7073
+      "likes": 14913,
+      "dislikes": 7171
     },
     "taco-bomb": {
       "universeId": "9696270185",
       "playing": 0,
-      "visits": 66160,
+      "visits": 66167,
       "favorites": 97,
       "created": "2026-02-08T16:29:33.067Z",
       "updated": "2026-06-13T14:15:00.075Z",
@@ -273,10 +284,10 @@
       "universeId": "10312532082",
       "description": "🚤 Watch your AI boats take control of the waves, race across open water, and earn rewards as they cruise in real time! Start with a small wooden boat in a calm bay and grow into a powerful fleet sailing across massive ocean circuits!\n\n🎮 GAME MECHANICS:\n\n🚤 Buy self-sailing boats that automatically race and earn rewards\n🌊 Unlock new sea routes with bigger waters and faster vessels\n📦 Smash floating crates for speed boosts and bonus rewards\n⚡ Upgrade Boat Speed, Crate Respawn Rate & Earnings Per Run\n\n✨ OTHER FEATURES:\n\n🏴‍☠️ Exclusive Pirate Ship (OP special boat!)\n💰 2x Speed & Reward boosts\n🏆 Global leaderboards\n🌊 Exciting circuits!\n\nJoin the group for updates! Don’t forget to ❤️ Like and ⭐ Favorite the game!",
       "playing": 0,
-      "visits": 8629,
+      "visits": 8635,
       "favorites": 524,
       "created": "2026-06-12T11:54:32.3Z",
-      "updated": "2026-08-18T17:52:48.967Z",
+      "updated": "2026-11-28T09:15:48.29Z",
       "maxPlayers": 8,
       "genre": "Simulation",
       "creator": {
@@ -333,14 +344,37 @@
       "likes": 12,
       "dislikes": 9
     },
+    "my-cave-house": {
+      "universeId": "10779424929",
+      "description": "Welcome to My Cave House! 🏡\n\n☀️ **DAYTIME**\n- 🛒 Visit the mall and collect furniture!\n- ⛏️ Dig and expand your underground cave!\n- 🛋️ Decorate and build your dream cave house!\n\n🌙 **NIGHTTIME**\n- 🦍 Beware of the Anomaly Ape!\n- 🤫 Hide inside your cave and stay quiet!\n- 💀 Don't let the Ape find you!\n\nBuild your dream cave by day and survive the nightmare at night!\n\n⚠️ Game is new, so expect a few bugs!\n\n👍 Like and Favorite for more updates! ⭐",
+      "playing": 23,
+      "visits": 6405,
+      "favorites": 33,
+      "created": "2026-11-27T22:36:54.464Z",
+      "updated": "2026-12-07T16:24:17.088Z",
+      "maxPlayers": 8,
+      "genre": "Survival",
+      "creator": {
+        "id": 151564450,
+        "name": "Crazay Dropper",
+        "type": "Group",
+        "verified": false
+      },
+      "images": [
+        "https://tr.rbxcdn.com/180DAY-684aef5784dbcc5d908223347c31db4a/768/432/Image/Png/noFilter",
+        "https://tr.rbxcdn.com/180DAY-96b1fa5ab987a13cd781038c693f2c65/768/432/Image/Png/noFilter"
+      ],
+      "likes": 10,
+      "dislikes": 3
+    },
     "clear-the-pixels": {
       "universeId": "10773535394",
       "description": "Welcome to Clear The Pixels!\n\nBreak millions of Pixels, upgrade your Balls, and reveal hidden worlds! 🌎✨\n\n**🎮 How to Play:**\n\n💥 Shoot Balls to break Pixels  \n💰 Earn Cash from broken Pixels  \n⚡ Upgrade your Balls to break faster  \n🎨 Reveal hidden Pixel Art  \n🌎 Unlock new Worlds  \n🏆 Clear all the Pixels!\n\n👍 Like the game and join the group for FREE rewards!",
-      "playing": 25,
-      "visits": 5906,
-      "favorites": 27,
+      "playing": 0,
+      "visits": 29315,
+      "favorites": 113,
       "created": "2026-10-28T18:20:18.178Z",
-      "updated": "2026-10-30T18:15:54.234Z",
+      "updated": "2026-11-01T14:59:19.471Z",
       "maxPlayers": 5,
       "genre": "Simulation",
       "creator": {
@@ -350,19 +384,20 @@
         "verified": false
       },
       "images": [
+        "https://tr.rbxcdn.com/180DAY-40ec54d778f1f93d21e710b2edc5cadf/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-1308a0261e0a0a944fa012c6e5da9ea3/768/432/Image/Png/noFilter"
       ],
-      "likes": 5,
-      "dislikes": 3
+      "likes": 17,
+      "dislikes": 22
     },
     "roll-a-pickaxe": {
       "universeId": "10773531847",
       "description": "⛏️ Welcome to **Roll a Pickaxe!** 💎\n\nRoll for powerful Pickaxes, mine valuable Ores, and discover rare Pickaxes to become the ultimate miner! ⚡✨\n\n**🎮 How to Play:**\n\n🎲 Roll for new Pickaxes with different rarities  \n⛏️ Equip your strongest Pickaxe to mine Ores  \n💎 Break blocks and discover valuable treasures  \n💰 Sell your Ores to earn Cash  \n🍀 Upgrade your Luck to roll even rarer Pickaxes  \n🌎 Unlock new areas with better Ores  \n🏆 Collect the rarest Pickaxes and complete your Index!\n\n❤️ Like the game and join the group for FREE rewards!",
-      "playing": 2,
-      "visits": 2601,
-      "favorites": 12,
+      "playing": 0,
+      "visits": 10693,
+      "favorites": 46,
       "created": "2026-10-28T17:54:20.731Z",
-      "updated": "2026-10-30T18:19:45.935Z",
+      "updated": "2026-11-01T14:22:31.612Z",
       "maxPlayers": 6,
       "genre": "Simulation",
       "creator": {
@@ -374,14 +409,14 @@
       "images": [
         "https://tr.rbxcdn.com/180DAY-82e4809b61ec4d4a820201ab441dfd4c/768/432/Image/Png/noFilter"
       ],
-      "likes": 5,
-      "dislikes": 2
+      "likes": 12,
+      "dislikes": 6
     },
     "clean-the-rooms": {
       "universeId": "10400326382",
       "playing": 6,
-      "visits": 390837,
-      "favorites": 1664,
+      "visits": 424931,
+      "favorites": 1806,
       "created": "2026-06-26T23:10:59.495Z",
       "updated": "2026-10-28T18:21:10.213Z",
       "maxPlayers": 10,
@@ -395,15 +430,15 @@
       "images": [
         "https://tr.rbxcdn.com/180DAY-c48d42d45f1a6655ae7f73858aecebb6/768/432/Image/Png/noFilter"
       ],
-      "likes": 146,
-      "dislikes": 134
+      "likes": 154,
+      "dislikes": 146
     },
     "right-door-for-brainrots": {
       "universeId": "9777782050",
       "description": "Welcome to Right Door for Brainrots!\n\nChoose how far you want to go! 💀\nStay alive and collect many Brainrots! ⚡\nUpgrade your character and get more cash! 💸\nUpgrade your plot to unlock more slots and place extra characters! 🏗️\nThere is no limit to how many floors you can have! 🔢\nBuild your dream Brainrot empire! ⭐\n\nYour Brainrots earn cash OFFLINE! 💤",
       "playing": 0,
-      "visits": 41634,
-      "favorites": 4214,
+      "visits": 41636,
+      "favorites": 4213,
       "created": "2026-02-22T09:15:16.65Z",
       "updated": "2026-10-06T15:47:15.247Z",
       "maxPlayers": 5,
@@ -424,11 +459,12 @@
       "universeId": "9223627423",
       "description": "🧱 STACK BATTLES – 1v1 Precision Showdown! ⚔️\n\nFace off in a fast-paced duel where every block matters.\nTake turns dropping pieces and try to build the tallest, cleanest tower without messing up.\nMiss the edge? Your stack gets smaller.\nPlay smarter, stay steady, and out-stack your opponent to win!\n\nPerfect timing. Zero mistakes. One champion. 🏆",
       "playing": 0,
-      "visits": 3935359,
-      "favorites": 395647,
+      "visits": 3938719,
+      "favorites": 395801,
       "created": "2025-11-22T16:11:23.01Z",
       "updated": "2026-09-16T16:13:53.89Z",
       "maxPlayers": 20,
+      "genre": "Puzzle",
       "creator": {
         "id": 35849039,
         "name": "Cook Food",
@@ -438,14 +474,14 @@
       "images": [
         "https://tr.rbxcdn.com/180DAY-03d39feeffef74a916c339341e782946/768/432/Image/Png/noFilter"
       ],
-      "likes": 943,
-      "dislikes": 881
+      "likes": 949,
+      "dislikes": 882
     },
     "scary-troll-tower": {
       "universeId": "9129212968",
       "description": "👋 Welcome to Scary Troll Tower!\n\nReach the top, become the fastest, and troll your friends! 🚨",
       "playing": 0,
-      "visits": 17044,
+      "visits": 17046,
       "favorites": 1633,
       "created": "2025-11-08T16:35:52.577Z",
       "updated": "2025-11-16T13:56:26.943Z",
@@ -466,7 +502,7 @@
       "universeId": "9081318756",
       "description": "Be a Brainrot!\n\nOpen Eggs Hatch Rare Brainrots\n\nClick to Earn Money!\n\n\nASMR, Fun, Simulator",
       "playing": 0,
-      "visits": 5119,
+      "visits": 5121,
       "favorites": 331,
       "created": "2025-11-01T18:51:59.757Z",
       "updated": "2026-02-15T10:37:46.173Z",
@@ -487,8 +523,8 @@
     "2048-tycoon": {
       "universeId": "9004570118",
       "playing": 0,
-      "visits": 13217,
-      "favorites": 1274,
+      "visits": 13369,
+      "favorites": 1286,
       "created": "2025-10-22T16:32:25.857Z",
       "updated": "2025-10-31T17:02:10.33Z",
       "maxPlayers": 8,
@@ -501,7 +537,7 @@
       "images": [
         "https://tr.rbxcdn.com/180DAY-307d10d85e67a1f2ac19bf344e16aa85/768/432/Image/Png/noFilter"
       ],
-      "likes": 6,
+      "likes": 7,
       "dislikes": 2
     },
     "get-off-the-road": {
@@ -509,9 +545,9 @@
       "description": "Get Off The Road!\nHide in safe zones and time your moves carefully — make it to the end to win!\n👍**LIKE THE GAME FOR MORE UPDATES AND CODES!**👍",
       "playing": 0,
       "visits": 42804,
-      "favorites": 4305,
+      "favorites": 4304,
       "created": "2025-10-19T16:15:50.447Z",
-      "updated": "2025-10-22T15:38:06.93Z",
+      "updated": "2026-11-16T12:17:59.83Z",
       "maxPlayers": 16,
       "genre": "Survival",
       "creator": {
@@ -530,10 +566,10 @@
       "universeId": "8961247674",
       "description": "🦶Don’t Get Stepped On!\nHide in safe zones and time your moves carefully — make it to the end to win!\n👍**LIKE THE GAME FOR MORE UPDATES AND CODES!**👍",
       "playing": 0,
-      "visits": 204134,
-      "favorites": 24704,
+      "visits": 204185,
+      "favorites": 24702,
       "created": "2025-10-16T23:07:45.767Z",
-      "updated": "2025-10-25T16:33:42.323Z",
+      "updated": "2026-11-16T12:17:24.01Z",
       "maxPlayers": 16,
       "genre": "Survival",
       "creator": {
@@ -573,10 +609,10 @@
       "universeId": "7651278908",
       "description": "🧠 2-Player IQ Test Challenge! 🧠\n\n👯‍♂️Team up with a friend and put your brains to the test!\n🤔 Solve mind-bending puzzles together and see who’s the real genius!\n💥 Work as a duo or compete head-to-head—only the smartest will survive the challenge!\n\nStage 39 Blue = 1111 Red = 9999\n\n🎁 Join the Group & ❤️ Like the game for bonus skips and exclusive updates!\n🔥 New levels added regularly—think you can beat them all?",
       "playing": 0,
-      "visits": 309855,
-      "favorites": 443,
+      "visits": 311257,
+      "favorites": 449,
       "created": "2025-05-05T20:31:00.75Z",
-      "updated": "2025-08-07T14:14:26.463Z",
+      "updated": "2026-11-16T12:15:05.702Z",
       "maxPlayers": 12,
       "genre": "Puzzle",
       "creator": {
@@ -589,13 +625,13 @@
         "https://tr.rbxcdn.com/180DAY-5f0a7cb26a0e7684c342cedb07c4d357/768/432/Image/Png/noFilter"
       ],
       "likes": 96,
-      "dislikes": 71
+      "dislikes": 72
     },
     "shockwave": {
       "universeId": "8107207720",
       "description": "⚡ Shockwave is a fast-paced team game where players capture flags, outmaneuver opponents, and use grenades to shift the tide — all in dynamic, competitive rounds.\n\n🎯 Capture enemy flag  \n🛡️ Defend your base  \n💣 Tactical grenades only  \n🚀 Zipline movement  \n🤸‍♂️ Ragdoll physics  \n👥 Competitive multiplayer  \n\n💡 Tips  \n• Stick with teammates for cover  \n• Cut off runners using ziplines  \n• Use grenades to control space  \n• Watch for dropped flags  \n• Adapt to the maps — mobility wins  \n\n🎖️ Credits  \nGame by: @Tapecti\nThumnail & icon by: @dead3yex\nIcons: @gvesster\n\nInspired by classic Capture the Flag modes \nMade with care, optimized for fun ⚙️",
       "playing": 0,
-      "visits": 976,
+      "visits": 978,
       "favorites": 5,
       "created": "2025-07-08T17:26:56.713Z",
       "updated": "2025-08-04T05:41:41.417Z",
@@ -615,7 +651,7 @@
     "ragdoll-cave": {
       "universeId": "8324454863",
       "playing": 0,
-      "visits": 11412,
+      "visits": 11414,
       "favorites": 79,
       "created": "2025-08-02T07:58:33.133Z",
       "updated": "2025-08-03T16:59:52.207Z",
@@ -637,7 +673,7 @@
       "description": "🔵 Quick Play: Minigames\nJump into fast-paced fun with a collection of quick and exciting challenges. Each round is a new test of skill, speed, and reflexes!\n\n🎯 Pick from a variety of minigames\n⚡ Play through short, action-packed rounds\n🏆 Aim for high scores and win streaks\n👥 Compete with friends or challenge yourself solo\n\n💡 Tips\n• Stay sharp - each game has unique rules\n• Practice makes perfect, don’t give up\n• Adapt quickly as the games change\n• Invite friends to make the competition even better\n\n🎖️ Credits\nGame by: @Tapecti\nThumbnail & icon by: @dead3yex",
       "playing": 0,
       "visits": 3121,
-      "favorites": 208,
+      "favorites": 207,
       "created": "2025-09-02T15:49:58.733Z",
       "updated": "2025-10-09T15:16:30.74Z",
       "maxPlayers": 20,
@@ -657,8 +693,8 @@
       "universeId": "8590174425",
       "description": "🔴 The Button: 2048\nPress the button to spawn 1’s, then drag and merge matching tiles to climb the number ladder.\nCan you build all the way up to 2048?\n\n🎯 Spawn 1’s with a button press\n🖱️ Drag and merge matching numbers\n🔢 Watch tiles combine into higher values\n🏆 Challenge yourself to reach the biggest number\n👥 Play solo or compete with friends for the highest merge\n\n💡 Tips\n• Don’t let the board get too crowded\n• Merge quickly to make space\n• Plan ahead - combos save time\n• Challenge friends to see who gets the highest tile\n\n🎖️ Credits\nGame by: @Tapecti\nThumnail & icon by: @dead3yex",
       "playing": 0,
-      "visits": 6292,
-      "favorites": 473,
+      "visits": 6361,
+      "favorites": 476,
       "created": "2025-08-30T16:13:48.833Z",
       "updated": "2025-10-12T14:10:23.413Z",
       "maxPlayers": 10,
@@ -678,7 +714,7 @@
       "universeId": "9310728449",
       "description": "Steal the Auras from powerful Aura Faces and RUN!\nSurvive as long as you can while holding the aura — the longer you last, the more points you earn. Don’t get caught… or you lose it all.\n\n✨ NEW UPDATE ✨ at 1K Likes\n\n👍 Like the game to show support!\n⭐ Favorite the game so you never miss an update!\n\nHave questions or suggestions? Join the group!",
       "playing": 0,
-      "visits": 421525,
+      "visits": 421537,
       "favorites": 269,
       "created": "2025-12-06T19:13:21.167Z",
       "updated": "2026-09-15T19:11:27.195Z",
@@ -700,10 +736,10 @@
       "universeId": "9269295137",
       "description": "🌎 COUNTRY BATTLES 🌎\n⚡ Test your brain vs real players!\n🏳️ Guess the country from its flag 🇯🇵🇫🇷🇧🇷 or answer tricky geography questions 🌍\n🔥 Fastest fingers win — one mistake and you’re out!\n🏆 Climb the leaderboards and prove you know more countries than anyone!\n👍 Like & favorite if you think you’re a geography master!",
       "playing": 0,
-      "visits": 142861,
+      "visits": 142885,
       "favorites": 129,
       "created": "2025-11-29T23:41:00.417Z",
-      "updated": "2026-01-22T16:56:28.337Z",
+      "updated": "2026-11-02T19:02:31.091Z",
       "maxPlayers": 20,
       "genre": "Party & Casual",
       "creator": {
@@ -722,7 +758,7 @@
     "ride-troll-tower": {
       "universeId": "9167714762",
       "playing": 0,
-      "visits": 7421,
+      "visits": 7422,
       "favorites": 390,
       "created": "2025-11-14T19:09:36.32Z",
       "updated": "2026-01-01T11:13:48.067Z",
@@ -741,83 +777,83 @@
     }
   },
   "studio": {
-    "playing": 123459,
-    "visits": 6863410391,
-    "games": 42,
+    "playing": 116292,
+    "visits": 7116825471,
+    "games": 51,
     "top": [
       {
         "name": "Fisch",
         "url": "https://www.roblox.com/games/16732694052",
-        "image": "https://tr.rbxcdn.com/180DAY-a2846a75df26a929cc2f526aecdfaef9/768/432/Image/Png/noFilter",
-        "playing": 62857
+        "image": "https://tr.rbxcdn.com/180DAY-ee76e7590f8a474ef14a34dda55c4528/768/432/Image/Png/noFilter",
+        "playing": 91405
       },
       {
-        "name": "Prison Dodgeball",
-        "url": "https://www.roblox.com/games/127270254210112",
-        "image": "https://tr.rbxcdn.com/180DAY-3fa77e7ebae17caddbd89f35d157586f/768/432/Image/Png/noFilter",
-        "playing": 9833
-      },
-      {
-        "name": "Hide to Steal Eggs",
-        "url": "https://www.roblox.com/games/138903917604369",
-        "image": "https://tr.rbxcdn.com/180DAY-7d106bce9db24fabafa13ec26edba418/768/432/Image/Png/noFilter",
-        "playing": 9182
-      },
-      {
-        "name": "() Hack Vault for Eggs",
-        "url": "https://www.roblox.com/games/123673291357707",
-        "image": "https://tr.rbxcdn.com/180DAY-923ece84b24f74ef2d376319dca09f6d/768/432/Image/Png/noFilter",
-        "playing": 4764
-      },
-      {
-        "name": "+1 Pickaxe Swing for Eggs",
-        "url": "https://www.roblox.com/games/109419302424115",
-        "image": "https://tr.rbxcdn.com/180DAY-222d2121ed5ad348015192250e3a5cd5/768/432/Image/Png/noFilter",
-        "playing": 4260
-      },
-      {
-        "name": "Break a Brainrot Lucky Block",
-        "url": "https://www.roblox.com/games/136993518427368",
-        "image": "https://tr.rbxcdn.com/180DAY-9a44981bce49feb29d9ff62c1d1af3a4/768/432/Image/Png/noFilter",
-        "playing": 4066
-      },
-      {
-        "name": "Lift Rock For Eggs",
-        "url": "https://www.roblox.com/games/76731343328034",
-        "image": "https://tr.rbxcdn.com/180DAY-ae0fec3d87e311189536658bf9751b7f/768/432/Image/Png/noFilter",
-        "playing": 3510
+        "name": "Build Your Pixel World!",
+        "url": "https://www.roblox.com/games/127331090074558",
+        "image": "https://tr.rbxcdn.com/180DAY-8b8bb13ccbb94c86642d187f1175208f/768/432/Image/Png/noFilter",
+        "playing": 10171
       },
       {
         "name": "Escape Waves For Lucky Blocks",
         "url": "https://www.roblox.com/games/119579217517090",
         "image": "https://tr.rbxcdn.com/180DAY-f4223fe8af3bcebb764f5202fa42c9bd/768/432/Image/Png/noFilter",
-        "playing": 3371
+        "playing": 3533
       },
       {
-        "name": "Jump For Eggs",
-        "url": "https://www.roblox.com/games/84272213941033",
-        "image": "https://tr.rbxcdn.com/180DAY-6d393c7233e3eab31af0ce6bc34fb038/768/432/Image/Png/noFilter",
-        "playing": 3038
+        "name": "Ragdoll Samurai",
+        "url": "https://www.roblox.com/games/104428502615407",
+        "image": "https://tr.rbxcdn.com/180DAY-adf1118348b002934e7b0f3b97c05c8a/768/432/Image/Png/noFilter",
+        "playing": 1583
       },
       {
-        "name": "My ASMR House",
-        "url": "https://www.roblox.com/games/113460023824827",
-        "image": "https://tr.rbxcdn.com/180DAY-90a0571a0605ade0c1761b0d0fa20a87/768/432/Image/Png/noFilter",
-        "playing": 2930
+        "name": "Survive 7 Days Till Christmas",
+        "url": "https://www.roblox.com/games/110973220173842",
+        "image": "https://tr.rbxcdn.com/180DAY-8f71699ed553fa7928e7d2eed69e46c9/768/432/Image/Png/noFilter",
+        "playing": 1142
       },
       {
-        "name": "Grow a Tail for Eggs",
-        "url": "https://www.roblox.com/games/99977672387884",
-        "image": "https://tr.rbxcdn.com/180DAY-563c8e6a065158c7afadd1a8e70ea8a4/768/432/Image/Png/noFilter",
-        "playing": 2843
+        "name": "Pull Lucky Blocks",
+        "url": "https://www.roblox.com/games/80861715191104",
+        "image": "https://tr.rbxcdn.com/180DAY-2a1d0ca38f0b0be48633fa6f2d7a8837/768/432/Image/Png/noFilter",
+        "playing": 802
       },
       {
-        "name": "Fat for Eggs",
-        "url": "https://www.roblox.com/games/114616252068006",
-        "image": "https://tr.rbxcdn.com/180DAY-c52ba0a771b1ac3a536fa065e24b691b/768/432/Image/Png/noFilter",
-        "playing": 1717
+        "name": "Hide to Steal Eggs",
+        "url": "https://www.roblox.com/games/138903917604369",
+        "image": "https://tr.rbxcdn.com/180DAY-7d106bce9db24fabafa13ec26edba418/768/432/Image/Png/noFilter",
+        "playing": 714
+      },
+      {
+        "name": "Pull An Egg",
+        "url": "https://www.roblox.com/games/70640255604878",
+        "image": "https://tr.rbxcdn.com/180DAY-a8b8d1edfc881661d2ccedf6d79b3b47/768/432/Image/Png/noFilter",
+        "playing": 708
+      },
+      {
+        "name": "Throw a Case For Dumplings",
+        "url": "https://www.roblox.com/games/107503891174296",
+        "image": "https://tr.rbxcdn.com/180DAY-08e1e8af7dcdd05fa3af74786584af5d/768/432/Image/Png/noFilter",
+        "playing": 621
+      },
+      {
+        "name": "Monkey Bomb Tag",
+        "url": "https://www.roblox.com/games/108843562394237",
+        "image": "https://tr.rbxcdn.com/180DAY-87421ad44d0b84b8a59ce68fe06713b9/768/432/Image/Png/noFilter",
+        "playing": 604
+      },
+      {
+        "name": "Prison Dodgeball",
+        "url": "https://www.roblox.com/games/127270254210112",
+        "image": "https://tr.rbxcdn.com/180DAY-3fa77e7ebae17caddbd89f35d157586f/768/432/Image/Png/noFilter",
+        "playing": 590
+      },
+      {
+        "name": "Escape The Anomaly Hospital",
+        "url": "https://www.roblox.com/games/72040029157330",
+        "image": "https://tr.rbxcdn.com/180DAY-6baa220013517f025506f87fa5b8884b/768/432/Image/Png/noFilter",
+        "playing": 456
       }
     ],
-    "updatedAt": "2026-10-30T19:22:49.019Z"
+    "updatedAt": "2026-12-07T16:29:31.254Z"
   }
 }

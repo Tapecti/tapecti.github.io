@@ -67,6 +67,15 @@ export const experiences: Experience[] = [
 
   // Earlier games, kept for the record.
   {
+    id: "my-cave-house",
+    title: "My Cave House",
+    role: "Lead Scripter",
+    universeId: "10779424929",
+    groupId: 151564450,
+    placeUrl: "https://www.roblox.com/games/137317526760157/My-Cave-House",
+    archive: true,
+  },
+  {
     id: "clear-the-pixels",
     title: "Clear The Pixels",
     role: "Lead Scripter",
