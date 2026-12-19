@@ -67,6 +67,16 @@ export const experiences: Experience[] = [
 
   // Earlier games, kept for the record.
   {
+    id: "my-sand-castle",
+    // Roblox carries a sun emoji in the name; the page keeps titles plain.
+    title: "My Sand Castle",
+    role: "Lead Scripter",
+    universeId: "10781527190",
+    groupId: 869083473,
+    placeUrl: "https://www.roblox.com/games/126934630669253/My-Sand-Castle",
+    archive: true,
+  },
+  {
     id: "my-cave-house",
     title: "My Cave House",
     role: "Lead Scripter",
