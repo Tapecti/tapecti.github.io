@@ -9,6 +9,7 @@ import type { StatsPayload } from "@/lib/metrics";
 import type { UniverseStats } from "@/lib/roblox";
 import { basePath, experiencePath, homePath, idFromPathname } from "@/lib/paths";
 import { isConfigured } from "@/lib/placeholder";
+import { showcaseScore } from "@/lib/showcase";
 import type { ProfileData } from "@/lib/profile-data";
 import { ProfileContext, type ProfileContextValue } from "./context";
 import { ExperienceView } from "./ExperienceView";
@@ -23,17 +24,8 @@ import { Groups } from "./sections/Groups";
 import { Hero } from "./sections/Hero";
 import { Studio } from "./sections/Studio";
 
-/** Smaller tiles under the featured game; everything after them waits behind "Show all games". */
-const SHOWCASE_TILES = 6;
-/*
- * A game only earns a tile once it has found real players and they liked it.
- * The rest are still listed under "Show all games": early games shown next to
- * the hits read as failures, however many there are.
- */
-const TILE_MIN_VISITS = 300_000;
-const TILE_MIN_LIKED = 0.6;
-/** Past this many visits a game has proved itself, whatever its rating says. */
-const TILE_PROVEN_VISITS = 1_000_000;
+/** Smaller tiles under the leading game; everything after them waits behind "Show all games". */
+const SHOWCASE_TILES = 3;
 
 type Props = {
   data: ProfileData;
@@ -221,29 +213,20 @@ export function ProfileApp({ data, initialExperienceId }: Props) {
       headshot: data.user?.headshot,
     };
 
-    const visits = (id: string) => stats[id]?.visits ?? -1;
-    const byVisits = (list: typeof experiences) => [...list].sort((a, b) => visits(b.id) - visits(a.id));
-    const featured = experiences.filter((e) => e.featured);
-    // Curated games take the tile slots first; the best archived games fill any left.
-    const candidates = [
-      ...byVisits(experiences.filter((e) => !e.featured && !e.archive)),
-      ...byVisits(experiences.filter((e) => !e.featured && e.archive)),
-    ];
-    const proven = (id: string) => {
-      const live = stats[id];
-      if (!live || live.visits < TILE_MIN_VISITS) return false;
-      if (live.visits >= TILE_PROVEN_VISITS) return true;
-      const votes = (live.likes ?? 0) + (live.dislikes ?? 0);
-      return votes === 0 || (live.likes ?? 0) / votes >= TILE_MIN_LIKED;
-    };
-    const tiles = byVisits(candidates.filter((e) => proven(e.id)).slice(0, SHOWCASE_TILES));
+    /*
+     * The showcase is earned, not listed: every game is scored on what it
+     * reached and what it is doing lately (see showcaseScore), the best one
+     * leads and the next three take the tiles. Nothing is pinned by hand, so
+     * a game that takes off climbs on its own and a quiet one slips back.
+     */
+    const ranked = [...experiences].sort((a, b) => showcaseScore(stats[b.id]) - showcaseScore(stats[a.id]));
 
     return {
       data,
       identity,
       stats,
-      ordered: [...featured, ...tiles, ...candidates.filter((e) => !tiles.includes(e))],
-      showcaseSize: featured.length + tiles.length,
+      ordered: ranked,
+      showcaseSize: Math.min(ranked.length, 1 + SHOWCASE_TILES),
       group: (id) => (id ? data.groups[id] : undefined),
       images: (experience) => [
         ...(experience.images ?? []).filter((img) => isConfigured(img.src)).map((img) => img.src),

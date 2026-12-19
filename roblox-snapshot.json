@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-19T09:31:46.100Z",
+  "savedAt": "2026-12-19T09:45:32.183Z",
   "user": {
     "id": 5299412295,
     "name": "Tapecti",
@@ -14,7 +14,7 @@
       "name": "CRAZAY APS",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 56686,
+      "memberCount": 56689,
       "rank": {
         "name": "Member",
         "value": 1
@@ -26,7 +26,7 @@
       "name": "King Ching",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 759014,
+      "memberCount": 759015,
       "rank": {
         "name": "Small Boss",
         "value": 66
@@ -50,7 +50,7 @@
       "name": "CRAZAY FOODS",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 155788,
+      "memberCount": 155827,
       "rank": {
         "name": "Member",
         "value": 1
@@ -98,7 +98,7 @@
       "name": "Crazay Dropper",
       "verified": false,
       "ownerId": 382906892,
-      "memberCount": 8971,
+      "memberCount": 8982,
       "rank": {
         "name": "Member",
         "value": 1
@@ -216,9 +216,9 @@
     "my-asmr-house": {
       "universeId": "10586746293",
       "description": "My ASMR House 🏠🎧\n\n☀️ Daytime\nYou’re safe… for now.\n🛋️ Drag ASMR furniture back to your house\n🚪 Unlock new rooms\n💰 Earn cash from your ASMR collection\n\n🌙 But at night...\nThe Monsters are outside… \n🔒 Stay inside your ASMR House\n👹 Don’t let the Monsters find you!\n\n👍 LIKE + ⭐ FAVORITE to survive the next update!",
-      "playing": 526,
-      "visits": 23128473,
-      "favorites": 95308,
+      "playing": 525,
+      "visits": 23128998,
+      "favorites": 95309,
       "created": "2026-07-28T17:41:23.639Z",
       "updated": "2026-12-12T21:40:49.206Z",
       "maxPlayers": 7,
@@ -234,15 +234,15 @@
         "https://tr.rbxcdn.com/180DAY-a3bff1a0f5fa23d63dec772ac650e634/768/432/Image/Png/noFilter",
         "https://tr.rbxcdn.com/180DAY-8c6f70ce238745f869a979575a2b4bbd/768/432/Image/Png/noFilter"
       ],
-      "likes": 48392,
-      "dislikes": 2967
+      "likes": 48394,
+      "dislikes": 2968
     },
     "driving-test": {
       "universeId": "9273584416",
       "description": "🚗 Welcome to Driving Test! Can you pass the ultimate driving exam? 🚗 \n\nDrive through challenging courses, avoid obstacles, and park perfectly to complete each stage. Every level tests your precision, control, and patience. This obby is made to make you a better driver!\n\n⭐ Unlock new cars\n🚘 Complete challenging parking courses\n🏆 Beat every stage\n🔥 Can you pass the final test?\n\n\nTags: Drive Car Challenge OBBY",
-      "playing": 29,
-      "visits": 16437743,
-      "favorites": 679249,
+      "playing": 27,
+      "visits": 16437791,
+      "favorites": 679253,
       "created": "2025-11-30T13:46:11.667Z",
       "updated": "2026-09-12T14:45:16.825Z",
       "maxPlayers": 8,
@@ -347,11 +347,11 @@
     "my-sand-castle": {
       "universeId": "10781527190",
       "description": "🏰 My Sand Castle \n\n☀️ Daytime\nYou’re safe… for now.\n🧱 Collect sand and build your castle\n💰 Earn cash and expand your castle\n\n🌙 But at night...\nThe GIANT SANDWORMS are coming…\n🛡️ Hide inside your sand castle\n😱 Survive until sunrise!\n\n👑 Build the BIGGEST sand castle and survive!\n\n👍 LIKE + ⭐ FAVORITE to survive the next update!",
-      "playing": 8,
-      "visits": 732,
+      "playing": 10,
+      "visits": 749,
       "favorites": 0,
       "created": "2026-12-05T18:35:29.312Z",
-      "updated": "2026-12-19T09:26:49.856Z",
+      "updated": "2026-12-19T09:42:55.415Z",
       "maxPlayers": 7,
       "genre": "Survival",
       "creator": {
@@ -369,8 +369,8 @@
     "my-cave-house": {
       "universeId": "10779424929",
       "description": "Welcome to My Cave House! 🏡\n\n☀️ **DAYTIME**\n- 🛒 Visit the mall and collect furniture!\n- ⛏️ Dig and expand your underground cave!\n- 🛋️ Decorate and build your dream cave house!\n\n🌙 **NIGHTTIME**\n- 🦍 Beware of the Anomaly Ape!\n- 🤫 Hide inside your cave and stay quiet!\n- 💀 Don't let the Ape find you!\n\nBuild your dream cave by day and survive the nightmare at night!\n\n⚠️ Game is new, so expect a few bugs!\n\n👍 Like and Favorite for more updates! ⭐",
-      "playing": 348,
-      "visits": 164477,
+      "playing": 373,
+      "visits": 164844,
       "favorites": 600,
       "created": "2026-11-27T22:36:54.464Z",
       "updated": "2026-12-18T22:15:42.596Z",
@@ -437,8 +437,8 @@
     },
     "clean-the-rooms": {
       "universeId": "10400326382",
-      "playing": 1,
-      "visits": 430010,
+      "playing": 0,
+      "visits": 430016,
       "favorites": 1821,
       "created": "2026-06-26T23:10:59.495Z",
       "updated": "2026-10-28T18:21:10.213Z",
@@ -800,83 +800,83 @@
     }
   },
   "studio": {
-    "playing": 296104,
-    "visits": 7275036417,
+    "playing": 298781,
+    "visits": 7275218821,
     "games": 52,
     "top": [
       {
         "name": "Chop a Tree and Grow an Egg",
         "url": "https://www.roblox.com/games/86473586185495",
         "image": "https://tr.rbxcdn.com/180DAY-eb18083315bb73ba27feac30f776db66/768/432/Image/Png/noFilter",
-        "playing": 140157
+        "playing": 141191
       },
       {
         "name": "Fisch",
         "url": "https://www.roblox.com/games/16732694052",
         "image": "https://tr.rbxcdn.com/180DAY-307fff65158c6773ad19bd161bc2eaa5/768/432/Image/Png/noFilter",
-        "playing": 126101
+        "playing": 127157
       },
       {
         "name": "Build Your Pixel World!",
         "url": "https://www.roblox.com/games/127331090074558",
         "image": "https://tr.rbxcdn.com/180DAY-8b8bb13ccbb94c86642d187f1175208f/768/432/Image/Png/noFilter",
-        "playing": 8183
+        "playing": 8380
       },
       {
         "name": "Throw a Case For Dumplings",
         "url": "https://www.roblox.com/games/107503891174296",
         "image": "https://tr.rbxcdn.com/180DAY-08e1e8af7dcdd05fa3af74786584af5d/768/432/Image/Png/noFilter",
-        "playing": 5335
+        "playing": 5378
       },
       {
         "name": "Escape Waves For Lucky Blocks",
         "url": "https://www.roblox.com/games/119579217517090",
         "image": "https://tr.rbxcdn.com/180DAY-f4223fe8af3bcebb764f5202fa42c9bd/768/432/Image/Png/noFilter",
-        "playing": 4554
+        "playing": 4454
       },
       {
         "name": "Ragdoll Samurai",
         "url": "https://www.roblox.com/games/104428502615407",
         "image": "https://tr.rbxcdn.com/180DAY-adf1118348b002934e7b0f3b97c05c8a/768/432/Image/Png/noFilter",
-        "playing": 2315
+        "playing": 2287
       },
       {
         "name": "Pull An Egg",
         "url": "https://www.roblox.com/games/70640255604878",
         "image": "https://tr.rbxcdn.com/180DAY-a8b8d1edfc881661d2ccedf6d79b3b47/768/432/Image/Png/noFilter",
-        "playing": 1468
-      },
-      {
-        "name": "Hide to Steal Eggs",
-        "url": "https://www.roblox.com/games/138903917604369",
-        "image": "https://tr.rbxcdn.com/180DAY-7d106bce9db24fabafa13ec26edba418/768/432/Image/Png/noFilter",
-        "playing": 837
+        "playing": 1578
       },
       {
         "name": "+1 Strength for Eggs",
         "url": "https://www.roblox.com/games/98610101874791",
         "image": "https://tr.rbxcdn.com/180DAY-edc04c724dd60792a63b84f41cfb3130/768/432/Image/Png/noFilter",
-        "playing": 821
+        "playing": 912
+      },
+      {
+        "name": "Hide to Steal Eggs",
+        "url": "https://www.roblox.com/games/138903917604369",
+        "image": "https://tr.rbxcdn.com/180DAY-7d106bce9db24fabafa13ec26edba418/768/432/Image/Png/noFilter",
+        "playing": 876
       },
       {
         "name": "Pull Lucky Blocks",
         "url": "https://www.roblox.com/games/80861715191104",
         "image": "https://tr.rbxcdn.com/180DAY-2a1d0ca38f0b0be48633fa6f2d7a8837/768/432/Image/Png/noFilter",
-        "playing": 551
+        "playing": 584
       },
       {
         "name": "Monkey Bomb Tag",
         "url": "https://www.roblox.com/games/108843562394237",
         "image": "https://tr.rbxcdn.com/180DAY-87421ad44d0b84b8a59ce68fe06713b9/768/432/Image/Png/noFilter",
-        "playing": 549
+        "playing": 544
       },
       {
         "name": "My ASMR House",
         "url": "https://www.roblox.com/games/113460023824827",
         "image": "https://tr.rbxcdn.com/180DAY-43413d24888f986ecba69bd861d5a410/768/432/Image/Png/noFilter",
-        "playing": 526
+        "playing": 537
       }
     ],
-    "updatedAt": "2026-12-19T09:31:39.128Z"
+    "updatedAt": "2026-12-19T09:45:21.861Z"
   }
 }
