@@ -17,8 +17,8 @@ export const experiences: Experience[] = [
     groupId: 869083473,
     placeUrl: "https://www.roblox.com/games/113460023824827/My-ASMR-House",
     featured: true,
-    // Stated by the developer: the highest concurrent players across all their games.
-    peakCCU: { value: 15114 },
+    // RoMonitor Stats, all time.
+    peakCCU: { value: 15143 },
   },
   {
     id: "driving-test",
@@ -28,6 +28,8 @@ export const experiences: Experience[] = [
     universeId: "9273584416",
     groupId: 44338751,
     placeUrl: "https://www.roblox.com/games/75927771299860/Driving-Test",
+    // RoMonitor Stats, all time.
+    peakCCU: { value: 7589 },
   },
   {
     id: "taco-bomb",
@@ -93,6 +95,8 @@ export const experiences: Experience[] = [
     groupId: 33519959,
     placeUrl: "https://www.roblox.com/games/124594753591595/Clear-The-Pixels",
     archive: true,
+    // Recorded by the stats worker, which began watching the day after this went up.
+    peakCCU: { value: 141, atLeast: true },
   },
   {
     id: "roll-a-pickaxe",
@@ -102,6 +106,8 @@ export const experiences: Experience[] = [
     groupId: 33519959,
     placeUrl: "https://www.roblox.com/games/104211263764424/Roll-a-Pickaxe",
     archive: true,
+    // Recorded by the stats worker, which began watching the day after this went up.
+    peakCCU: { value: 160, atLeast: true },
   },
   {
     id: "clean-the-rooms",
@@ -111,6 +117,8 @@ export const experiences: Experience[] = [
     groupId: 869083473,
     placeUrl: "https://www.roblox.com/games/116995685365102/Clean-The-Rooms",
     archive: true,
+    // RoMonitor Stats, all time.
+    peakCCU: { value: 63 },
   },
   {
     id: "right-door-for-brainrots",
@@ -129,6 +137,8 @@ export const experiences: Experience[] = [
     groupId: 35849039,
     placeUrl: "https://www.roblox.com/games/105140101311780/Stack-Battles",
     archive: true,
+    // RoMonitor Stats, all time.
+    peakCCU: { value: 2210 },
   },
   {
     id: "scary-troll-tower",
@@ -174,6 +184,8 @@ export const experiences: Experience[] = [
     groupId: 33549789,
     placeUrl: "https://www.roblox.com/games/76266551100780/Dont-Get-Stomped",
     archive: true,
+    // Counted off one server in a screenshot, so the true peak is higher.
+    peakCCU: { value: 8, atLeast: true },
   },
   {
     id: "easy-gun-obby",
@@ -183,6 +195,8 @@ export const experiences: Experience[] = [
     groupId: 35758741,
     placeUrl: "https://www.roblox.com/games/71323167763558/Easy-Gun-Obby",
     archive: true,
+    // Counted off one server in a screenshot, so the true peak is higher.
+    peakCCU: { value: 8, atLeast: true },
   },
   {
     id: "2-player-iq-test",
@@ -246,6 +260,8 @@ export const experiences: Experience[] = [
     groupId: 35849039,
     placeUrl: "https://www.roblox.com/games/85161761114200/Country-Battles",
     archive: true,
+    // Stated by the developer.
+    peakCCU: { value: 1600 },
   },
   {
     id: "ride-troll-tower",

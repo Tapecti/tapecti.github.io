@@ -28,12 +28,13 @@ const LIVE_WEIGHT = 1;
 /** The best it has been seen at, which outlives a quiet afternoon but counts for less. */
 const PEAK_WEIGHT = 0.3;
 
-export function showcaseScore(live: UniverseStats | undefined): number {
+/** `stated` is the peak the data records for the game, where one is known. */
+export function showcaseScore(live: UniverseStats | undefined, stated = 0): number {
   if (!live) return -1;
   const playing = live.playing ?? 0;
   const reach = Math.log10(1 + (live.visits ?? 0));
-  // Roblox publishes no historical peak, so this is the highest the stats worker has seen.
-  const peak = Math.max(live.peak ?? 0, playing);
+  // Roblox publishes no historical peak, so the best there is: what was stated, or what the worker saw.
+  const peak = Math.max(stated, live.peak ?? 0, playing);
 
   return reach + LIVE_WEIGHT * Math.log10(1 + playing) + PEAK_WEIGHT * Math.log10(1 + peak);
 }

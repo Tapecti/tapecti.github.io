@@ -219,7 +219,8 @@ export function ProfileApp({ data, initialExperienceId }: Props) {
      * leads and the next three take the tiles. Nothing is pinned by hand, so
      * a game that takes off climbs on its own and a quiet one slips back.
      */
-    const ranked = [...experiences].sort((a, b) => showcaseScore(stats[b.id]) - showcaseScore(stats[a.id]));
+    const score = (e: (typeof experiences)[number]) => showcaseScore(stats[e.id], e.peakCCU?.value ?? 0);
+    const ranked = [...experiences].sort((x, y) => score(y) - score(x));
 
     return {
       data,

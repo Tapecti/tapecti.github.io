@@ -2,10 +2,11 @@
 
 import { useId, useState, type CSSProperties, type MouseEvent } from "react";
 import type { Experience } from "@/data/types";
-import { formatCompact, formatMonth } from "@/lib/format";
+import { formatCompact, formatMonth, formatPeak } from "@/lib/format";
 import { experiencePath } from "@/lib/paths";
 import { shown } from "@/lib/placeholder";
 import { useProfile } from "../context";
+import { peakFor } from "@/lib/peak";
 import { createdLine, keyFacts, Votes } from "../facts";
 import { GroupLine } from "../GroupLine";
 import { reveal } from "../reveal";
@@ -85,6 +86,7 @@ function Tile({ experience, index }: { experience: Experience; index: number }) 
   const { stats } = useProfile();
   const onOpen = useOpen(experience.id);
   const live = stats[experience.id];
+  const peak = peakFor(experience, stats);
   const created = formatMonth(live?.created);
 
   return (
@@ -99,6 +101,7 @@ function Tile({ experience, index }: { experience: Experience; index: number }) 
           <span className={styles.tileMeta}>
             <span className={styles.figures}>
               <span>{formatCompact(live.visits)} visits</span>
+              {peak && <span className={styles.peak}>{formatPeak(peak)} peak</span>}
               <Playing count={live.playing} className={styles.playing} />
             </span>
             <Votes stats={live} className={styles.votes} />
@@ -123,6 +126,7 @@ function Playing({ count, className }: { count: number; className?: string }) {
 function Row({ experience, index }: { experience: Experience; index: number }) {
   const { stats } = useProfile();
   const onOpen = useOpen(experience.id);
+  const peak = peakFor(experience, stats);
   const live = stats[experience.id];
 
   return (
@@ -137,6 +141,7 @@ function Row({ experience, index }: { experience: Experience; index: number }) {
           <>
             <span className={styles.rowFigures}>
               <span className={styles.rowVisits}>{formatCompact(live.visits)} visits</span>
+              {peak && <span className={styles.peak}>{formatPeak(peak)} peak</span>}
               <Playing count={live.playing} className={styles.playing} />
             </span>
             <Votes stats={live} className={styles.rowVotes} />
