@@ -176,6 +176,11 @@
   white-space: nowrap;
 }
 
+/* The most players a game has ever held at once; never wrapped away from its figure. */
+.peak {
+  white-space: nowrap;
+}
+
 /* ── Every game, behind a button ──────────────────────── */
 
 .all {
