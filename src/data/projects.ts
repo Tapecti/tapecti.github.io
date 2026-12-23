@@ -96,7 +96,7 @@ export const experiences: Experience[] = [
     placeUrl: "https://www.roblox.com/games/124594753591595/Clear-The-Pixels",
     archive: true,
     // Recorded by the stats worker, which began watching the day after this went up.
-    peakCCU: { value: 141, atLeast: true },
+    peakCCU: { value: 141 },
   },
   {
     id: "roll-a-pickaxe",
@@ -107,7 +107,7 @@ export const experiences: Experience[] = [
     placeUrl: "https://www.roblox.com/games/104211263764424/Roll-a-Pickaxe",
     archive: true,
     // Recorded by the stats worker, which began watching the day after this went up.
-    peakCCU: { value: 160, atLeast: true },
+    peakCCU: { value: 160 },
   },
   {
     id: "clean-the-rooms",
@@ -184,8 +184,8 @@ export const experiences: Experience[] = [
     groupId: 33549789,
     placeUrl: "https://www.roblox.com/games/76266551100780/Dont-Get-Stomped",
     archive: true,
-    // Counted off one server in a screenshot, so the true peak is higher.
-    peakCCU: { value: 8, atLeast: true },
+    // Counted off one server in a screenshot, so this is an estimate.
+    peakCCU: { value: 8, estimated: true },
   },
   {
     id: "easy-gun-obby",
@@ -195,8 +195,8 @@ export const experiences: Experience[] = [
     groupId: 35758741,
     placeUrl: "https://www.roblox.com/games/71323167763558/Easy-Gun-Obby",
     archive: true,
-    // Counted off one server in a screenshot, so the true peak is higher.
-    peakCCU: { value: 8, atLeast: true },
+    // Counted off one server in a screenshot, so this is an estimate.
+    peakCCU: { value: 8, estimated: true },
   },
   {
     id: "2-player-iq-test",

@@ -78,7 +78,7 @@ export function ExperienceView({ experience, closing, onClosed }: Props) {
   if (live) figures.push({ key: "active", label: "Active", value: <AnimatedNumber value={live.playing} /> });
   const peak = peakFor(experience, stats);
   if (peak) {
-    figures.push({ key: "peak", label: "Peak CCU", value: peak.atLeast ? `${formatCompact(peak.value)}+` : formatExact(peak.value) });
+    figures.push({ key: "peak", label: "Peak CCU", value: `${peak.estimated ? "≈" : ""}${formatExact(peak.value)}` });
   }
   if (live?.favorites !== undefined) figures.push({ key: "favorites", label: "Favorites", value: formatExact(live.favorites) });
   if (live) figures.push({ key: "visits", label: "Visits", value: formatCompact(live.visits) });

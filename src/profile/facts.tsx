@@ -67,7 +67,7 @@ export function keyFacts(experience: Experience, allStats: Record<string, Univer
   const stats = allStats[experience.id];
   const peak = peakFor(experience, allStats);
   if (peak) {
-    facts.push({ key: "peak", label: "Peak CCU", value: peak.atLeast ? `${formatCompact(peak.value)}+` : formatExact(peak.value) });
+    facts.push({ key: "peak", label: "Peak CCU", value: `${peak.estimated ? "\u2248" : ""}${formatExact(peak.value)}` });
   }
   if (stats && stats.playing > 0) {
     facts.push({ key: "playing", label: site.liveMetrics ? "Playing now" : "Playing", value: <AnimatedNumber value={stats.playing} /> });

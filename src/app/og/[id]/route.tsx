@@ -32,7 +32,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
     const peak = topPeak(all);
     const figures: Figure[] = [{ value: String(experiences.length), label: "Games shipped" }];
     if (reporting.length > 0) figures.push({ value: formatCompact(visits), label: "Visits" });
-    if (peak) figures.push({ value: `${formatExact(peak.value)}${peak.atLeast ? "+" : ""}`, label: "Peak CCU" });
+    if (peak) figures.push({ value: `${peak.estimated ? "\u2248" : ""}${formatExact(peak.value)}`, label: "Peak CCU" });
 
     return renderOgImage({
       kind: "profile",
@@ -54,7 +54,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ id:
   const figures: Figure[] = [];
   if (stats) figures.push({ value: formatCompact(stats.visits), label: "Visits" });
   if (peak) {
-    figures.push({ value: `${formatExact(peak.value)}${peak.atLeast ? "+" : ""}`, label: "Peak CCU" });
+    figures.push({ value: `${peak.estimated ? "\u2248" : ""}${formatExact(peak.value)}`, label: "Peak CCU" });
   } else if (stats?.likes !== undefined && stats.dislikes !== undefined && stats.likes + stats.dislikes > 0) {
     figures.push({ value: `${Math.round((stats.likes / (stats.likes + stats.dislikes)) * 100)}%`, label: "Liked" });
   }

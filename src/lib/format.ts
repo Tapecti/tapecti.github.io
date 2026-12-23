@@ -19,9 +19,9 @@ export function formatWords(value: number): string {
   return formatExact(value);
 }
 
-/** Peak figure with its qualifier: { 8000, atLeast } → "8K+". */
-export function formatPeak(peak: { value: number; atLeast?: boolean }): string {
-  return `${compact.format(peak.value)}${peak.atLeast ? "+" : ""}`;
+/** Peak figure, marked when it is an estimate: { 8, estimated } → "≈8". */
+export function formatPeak(peak: { value: number; estimated?: boolean }): string {
+  return `${peak.estimated ? "≈" : ""}${compact.format(peak.value)}`;
 }
 
 const monthYear = new Intl.DateTimeFormat("en", { month: "long", year: "numeric", timeZone: "UTC" });

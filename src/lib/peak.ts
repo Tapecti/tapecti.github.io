@@ -2,7 +2,7 @@ import { experiences } from "@/data/projects";
 import type { Experience } from "@/data/types";
 import type { UniverseStats } from "./roblox";
 
-export type PeakFigure = { value: number; atLeast?: boolean };
+export type PeakFigure = { value: number; estimated?: boolean };
 type Stats = Record<string, UniverseStats | undefined>;
 
 /**
@@ -14,14 +14,18 @@ type Stats = Record<string, UniverseStats | undefined>;
 const TRACKING_SINCE = Date.parse("2026-10-29T00:00:00Z");
 
 /**
- * Peak CCU can never be lower than what is live right now, nor lower than a
- * figure already reached. Three sources, highest wins: the peak stated in the
- * data, the record the worker has sampled, and the players in the game at
- * this moment.
+ * The peak to show for one game.
  *
- * A stated peak is one Tapecti has evidence for and is shown as given. A
- * tracked one is a floor, since the worker samples every few minutes, so it
- * is shown as "at least".
+ * Two kinds of figure. One stated in the data, which someone found evidence
+ * for, and one the stats worker saw for itself. Anything the worker has
+ * watched beats a stated figure, however that figure was arrived at: it is
+ * the one number here that was definitely true at some moment, which is also
+ * how a game climbing right now keeps its peak current without anyone
+ * editing it.
+ *
+ * A game that was already quiet before the worker arrived has no record worth
+ * printing, so unless its peak is stated it shows none: better nothing than a
+ * 2 under a game that once held thousands.
  */
 function raisedPeak(experience: Experience, stats: Stats): PeakFigure | undefined {
   const live = stats[experience.id];
@@ -29,10 +33,10 @@ function raisedPeak(experience: Experience, stats: Stats): PeakFigure | undefine
   const created = live?.created ? Date.parse(live.created) : NaN;
   const watchedFromBirth = Number.isFinite(created) && created >= TRACKING_SINCE;
 
-  const tracked = watchedFromBirth ? Math.max(live?.peak ?? 0, live?.playing ?? 0) : 0;
-  const best = Math.max(stated?.value ?? 0, tracked);
-  if (best <= 0) return undefined;
-  return best === stated?.value ? stated : { value: best, atLeast: true };
+  const seen = Math.max(live?.peak ?? 0, live?.playing ?? 0);
+  // What the worker saw counts for any game it has watched beat its stated figure.
+  if (seen > (stated?.value ?? 0) && (watchedFromBirth || stated)) return { value: seen };
+  return stated && stated.value > 0 ? stated : undefined;
 }
 
 /** The highest peak across every game, and the game that set it. */

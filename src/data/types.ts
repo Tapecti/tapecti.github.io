@@ -36,9 +36,10 @@ export type Experience = {
   archive?: boolean;
   /**
    * Highest concurrent players. Roblox does not publish peak CCU, so this is
-   * the only stored figure. `atLeast` renders a lower bound, e.g. "8K+".
+   * the only stored figure. `estimated` marks one that was worked out rather
+   * than read from a source, and renders as "\u22488".
    */
-  peakCCU?: { value: number; atLeast?: boolean };
+  peakCCU?: { value: number; estimated?: boolean };
   /** Local screenshots under /public/media. Roblox thumbnails are used when empty. */
   images?: { src: string; alt: string }[];
 };
